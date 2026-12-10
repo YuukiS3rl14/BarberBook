@@ -1,0 +1,13 @@
+BarberBook | Credenciales de prueba
+
+Trabajador
+Usuario: trabajador
+Contraseña: Barbero2026!
+Puede abrir el calendario, consultar el historial global y administrar clientes, barberos y servicios.
+
+Cliente
+Usuario: cliente
+Contraseña: Cliente2026!
+Puede consultar el catálogo y los horarios disponibles, y gestionar las reservas de Camila Reyes.
+
+Ambas cuentas y los datos de demostración se crean al iniciar sesión por primera vez.
