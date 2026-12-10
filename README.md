@@ -1,5 +1,11 @@
 # BarberBook
 
+![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![Tkinter con Tk 8.6](https://img.shields.io/badge/Tkinter-Tk%208.6-08654D)
+![Almacenamiento local en JSON](https://img.shields.io/badge/Datos-JSON-8250DF)
+![PyInstaller 6.22.3](https://img.shields.io/badge/PyInstaller-6.22.3-B75517)
+![Ejecutable para Windows x64](https://img.shields.io/badge/Windows-x64-0078D4)
+
 Aplicación de escritorio para gestionar reservas de una barbería. Abre **`dist\BarberBook.exe`** con doble clic en Windows. El ejecutable incluye Python y Tkinter. Las dos cuentas de demostración están en [`credenciales_prueba.txt`](credenciales_prueba.txt).
 
 ## Uso
